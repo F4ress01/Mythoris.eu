@@ -116,9 +116,6 @@ export default function Nav() {
           </li>
         </ul>
         <div className="nav-cta">
-          <div className="nav-search">
-            <ProfileSearch />
-          </div>
           <LanguageSelect />
           <UserMenu />
           <button className="ip-chip" type="button" onClick={copyIp}>

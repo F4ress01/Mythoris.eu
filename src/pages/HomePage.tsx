@@ -1,6 +1,7 @@
 import BackToTop from "../components/BackToTop";
 import Community from "../components/Community";
 import DiscordHighlight from "../components/DiscordHighlight";
+import Features from "../components/Features";
 import Footer from "../components/Footer";
 import Gameplay from "../components/Gameplay";
 import Hero from "../components/Hero";
@@ -19,6 +20,7 @@ export default function HomePage() {
       <Nav />
       <main id="top">
         <Hero />
+        <Features />
         <Gameplay />
         <DiscordHighlight />
         <Community />
