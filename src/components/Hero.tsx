@@ -1,6 +1,5 @@
 import { MC_VERSION, SERVER_IP } from "../content";
 import { useSite } from "../context/SiteProvider";
-import ProfileSearch from "./ProfileSearch";
 
 export default function Hero() {
   const { t, copyIp } = useSite();
@@ -27,10 +26,6 @@ export default function Hero() {
             <button type="button" onClick={copyIp}>
               {t.hero.copy}
             </button>
-          </div>
-
-          <div className="hero-search">
-            <ProfileSearch />
           </div>
 
           <div className="hero-actions" style={{ marginTop: 26 }}>
