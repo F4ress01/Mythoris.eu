@@ -1,5 +1,6 @@
 import { MC_VERSION, SERVER_IP } from "../content";
 import { useSite } from "../context/SiteProvider";
+import HeroCard from "./HeroCard";
 import ProfileSearch from "./ProfileSearch";
 
 export default function Hero() {
@@ -53,6 +54,7 @@ export default function Hero() {
             </div>
           </div>
         </div>
+        <HeroCard />
       </div>
     </section>
   );
