@@ -1,35 +1,35 @@
-/* Tokeny v3: noc w tawernie - latarniany bursztyn (akcje) + fiolet stolu zaklinania (struktura). Zielony tylko dla "online". */
+/* Tokeny v4: zielona paleta (las/Mythoris) - limonkowa zielen akcji, mietowa struktura, ciemna zielen tla. */
 :root{
-    --bg:#12141C;
-    --panel:#1A1E29;
-    --panel-2:#222736;
-    --grid-line:rgba(183,156,255,0.035);
+    --bg:#0C1710;
+    --panel:#13231A;
+    --panel-2:#1A2F22;
+    --grid-line:rgba(120,230,150,0.035);
     --black:#000000;
 
-    --accent:#FFB23E;
-    --accent-2:#FFC96B;
-    --accent-deep:#B86E0E;
-    --accent-shadow:#4A2D05;
-    --ench:#B79CFF;
-    --ench-deep:#4B2BA8;
-    --tip-bg:#120A24;
-    --tip-line:#6A3BF0;
+    --accent:#7ED957;
+    --accent-2:#A8EE80;
+    --accent-deep:#2E8B3A;
+    --accent-shadow:#0E2C14;
+    --ench:#6FE3B0;
+    --ench-deep:#1D7A52;
+    --tip-bg:#07150C;
+    --tip-line:#2FBF5A;
     --ok:#5BE38A;
     --red:#E8604F;
 
-    --dirt:#343B50;
-    --dirt-light:#444C66;
-    --dirt-dark:#222736;
+    --dirt:#2B3D30;
+    --dirt-light:#3A5041;
+    --dirt-dark:#1A2B20;
 
-    --stone:#8E96AB;
+    --stone:#8FA896;
     --stone-light:#D9DCE6;
-    --stone-dark:#2C3246;
-    --stone-darker:#1A1E29;
+    --stone-dark:#223427;
+    --stone-darker:#13231A;
 
     --ink:#000000;
     --parchment:#ECE6D6;
-    --muted:#A6ADC1;
-    --muted-2:#9199B0;
+    --muted:#A5B8AA;
+    --muted-2:#93A898;
 
     --font-pixel:'Pixelify Sans', monospace;
     --font-body:'Inter', system-ui, sans-serif;
@@ -78,7 +78,7 @@
   header.nav{
     position:sticky; top:0; z-index:40;
     padding-top:env(safe-area-inset-top,0px);
-    background:rgba(18,20,28,0.92);
+    background:rgba(12,23,16,0.92);
     border-bottom:3px solid #000;
     box-shadow:0 4px 0 0 var(--accent-shadow);
   }
@@ -129,13 +129,12 @@
     position:relative; overflow:hidden;
     border-bottom:3px solid #000;
     background:
-      radial-gradient(ellipse 900px 480px at 78% -6%, rgba(106,59,240,0.16), transparent 60%),
-      radial-gradient(ellipse 700px 460px at 8% 108%, rgba(255,178,62,0.09), transparent 60%),
+      radial-gradient(ellipse 900px 480px at 78% -6%, rgba(47,191,90,0.18), transparent 60%),
+      radial-gradient(ellipse 700px 460px at 8% 108%, rgba(168,238,128,0.08), transparent 60%),
       var(--bg);
   }
   .hero-grid{ display:grid; grid-template-columns:1fr; gap:48px; align-items:center; padding-block:76px 64px; text-align:left; }
-  @media (min-width:1020px){ .hero-grid{ grid-template-columns:minmax(0,1.15fr) minmax(300px,0.85fr); gap:56px; } }
-  .hero-logo{ max-width:640px; width:100%; margin-bottom:8px; }
+  .hero-logo{ display:block; max-width:640px; width:100%; height:auto; aspect-ratio:1600 / 249; margin-bottom:8px; }
   .eyebrow{
     font-family:var(--font-pixel); font-size:0.85rem; color:var(--ench);
     margin:0 0 4px; letter-spacing:0.05em;
@@ -156,7 +155,7 @@
   @media (prefers-reduced-motion: reduce){ .btn{ transition:none; } .btn:hover{ transform:none; } }
   .btn-primary{
     background:linear-gradient(180deg, var(--accent-2), var(--accent-deep));
-    color:#2A1700;
+    color:#06210B;
     box-shadow: inset -4px -4px 0 0 rgba(0,0,0,0.25), inset 4px 4px 0 0 rgba(255,255,255,0.25), 5px 5px 0 0 #000;
     text-shadow:none;
   }
@@ -173,7 +172,7 @@
   .join-box{
     display:grid; grid-template-columns:1fr auto; max-width:480px;
     background:var(--tip-bg); border:3px solid var(--tip-line);
-    box-shadow:inset 0 0 0 2px #1E0B4A, 0 0 0 3px #000, 0 0 36px rgba(106,59,240,.28);
+    box-shadow:inset 0 0 0 2px #0E3B1E, 0 0 0 3px #000, 0 0 36px rgba(47,191,90,.26);
   }
   .join-box .label{
     grid-column:1 / -1; padding:10px 16px 0; font-size:.78rem; color:var(--ench);
@@ -184,7 +183,7 @@
     font-size:clamp(1.3rem, 5vw, 1.8rem); text-shadow:2px 2px 0 #000; word-break:break-all;
   }
   .join-box button{
-    align-self:center; margin:0 14px 6px 0; background:var(--accent); color:#2A1700; border:3px solid #000;
+    align-self:center; margin:0 14px 6px 0; background:var(--accent); color:#06210B; border:3px solid #000;
     padding:10px 16px; cursor:pointer; font-family:var(--font-pixel); font-size:.82rem;
   }
   .join-box button:hover{ background:var(--accent-2); }
@@ -377,7 +376,7 @@
   .seg{ display:inline-flex; border:3px solid #000; box-shadow:3px 3px 0 0 #000; }
   .seg button{ background:var(--stone-dark); color:var(--muted); border:none; padding:10px 14px; cursor:pointer; font-family:var(--font-pixel); font-size:0.75rem; }
   .seg button + button{ border-left:3px solid #000; }
-  .seg button.active{ background:var(--accent); color:#2A1700; }
+  .seg button.active{ background:var(--accent); color:#06210B; }
   .field{
     width:100%; background:var(--panel-2); color:var(--parchment); border:3px solid #000; padding:10px 12px;
     font-family:var(--font-body); font-size:0.95rem; box-shadow:3px 3px 0 0 #000;
@@ -482,36 +481,8 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .rarity-rare, .rarity-epic{ filter:brightness(1.55); }
 
 
-/* ---------- hero: karta przedmiotu (system identyfikacji) ---------- */
-.item-card{ margin:0; max-width:400px; justify-self:center; width:100%; }
-.item-caption{ font-family:var(--font-pixel); font-size:.8rem; color:var(--muted); margin-bottom:10px; }
-.item-tip{
-  background:var(--tip-bg); border:3px solid var(--tip-line);
-  box-shadow:inset 0 0 0 2px #1E0B4A, 0 0 0 3px #000, 0 0 44px rgba(106,59,240,.3), 8px 8px 0 3px #000;
-  padding:18px 20px 16px; font-family:var(--font-pixel);
-}
-.item-name{ margin:0 0 4px; font-size:1.2rem; color:var(--accent); text-shadow:2px 2px 0 #000; line-height:1.3; }
-.item-type{ margin:0 0 14px; font-size:.82rem; color:var(--muted); }
-.item-type span{ color:var(--ench); margin-right:6px; }
-.item-stats{ list-style:none; margin:0 0 14px; padding:0; display:grid; gap:11px; }
-.item-stats li{
-  display:grid; grid-template-columns:1fr auto auto; column-gap:12px; row-gap:5px; align-items:baseline; font-size:.88rem;
-}
-.st-label{ color:var(--parchment); }
-.st-value{ color:var(--ok); }
-.st-pct{ min-width:3.2ch; text-align:right; font-size:.78rem; color:var(--muted); }
-.st-pct[data-tier="hi"]{ color:var(--accent-2); }
-.st-pct[data-tier="lo"]{ color:var(--red); }
-.st-bar{ grid-column:1 / -1; height:6px; background:#000; display:block; }
-.st-bar i{ display:block; height:100%; background:linear-gradient(90deg, var(--ench-deep), var(--ench)); }
-.item-req{ margin:0 0 6px; font-size:.78rem; color:var(--muted-2); border-top:2px solid #1E0B4A; padding-top:10px; }
-.item-quality{ margin:0; font-size:.82rem; color:var(--ench); }
-.item-quality b{ color:var(--accent-2); }
-.item-foot{ margin:14px 2px 0; font-size:.84rem; color:var(--muted); line-height:1.5; }
-@media (max-width:1019px){ .item-card{ justify-self:start; } }
-
 /* ---------- sekcja "co znajdziesz na serwerze" ---------- */
-.features{ padding-block:84px 72px; background:linear-gradient(180deg, rgba(26,30,41,.55), transparent); }
+.features{ padding-block:84px 72px; background:linear-gradient(180deg, rgba(19,35,26,.55), transparent); }
 .feature-grid{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:22px; }
 @media (max-width:980px){ .feature-grid{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
 @media (max-width:620px){ .feature-grid{ grid-template-columns:1fr; } }
