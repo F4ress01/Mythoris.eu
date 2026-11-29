@@ -1,12 +1,7 @@
 import type { LocaleCode } from "./locales";
 
-/** Teksty nowych elementow strony glownej: karta przedmiotu w hero i sekcja "Co znajdziesz na serwerze". */
+/** Teksty nowych elementow strony glownej: sekcja "Co znajdziesz na serwerze". */
 export interface HomeText {
-  card: {
-    caption: string; name: string; rarity: string; type: string;
-    stats: { label: string; value: string; pct: number }[];
-    req: string; quality: string; foot: string;
-  };
   features: {
     kicker: string; title: string; lede: string;
     items: { icon: string; tone: "amber" | "violet" | "green" | "red"; title: string; text: string }[];
@@ -14,20 +9,6 @@ export interface HomeText {
 }
 
 const pl: HomeText = {
-  card: {
-    caption: "Każdy przedmiot jest inny",
-    name: "Ostrze Popielnego Strażnika",
-    rarity: "Legendarny",
-    type: "Miecz jednoręczny",
-    stats: [
-      { label: "Obrażenia", value: "142–168", pct: 87 },
-      { label: "Szansa na krytyk", value: "+6%", pct: 92 },
-      { label: "Szybkość ataku", value: "+11%", pct: 64 },
-    ],
-    req: "Wymaga: Wojownik, poz. 35",
-    quality: "Jakość identyfikacji",
-    foot: "Rzadki przedmiot z bossa. Twoja sztuka może mieć lepsze lub gorsze statystyki.",
-  },
   features: {
     kicker: "CO ZNAJDZIESZ NA SERWERZE",
     title: "Świat, w którym jest co robić",
@@ -44,20 +25,6 @@ const pl: HomeText = {
 };
 
 const en: HomeText = {
-  card: {
-    caption: "Every item is different",
-    name: "Ashen Warden's Blade",
-    rarity: "Legendary",
-    type: "One-handed sword",
-    stats: [
-      { label: "Damage", value: "142–168", pct: 87 },
-      { label: "Crit chance", value: "+6%", pct: 92 },
-      { label: "Attack speed", value: "+11%", pct: 64 },
-    ],
-    req: "Requires: Warrior, lv. 35",
-    quality: "Identification quality",
-    foot: "A rare boss drop. Your copy can roll better or worse stats.",
-  },
   features: {
     kicker: "WHAT YOU WILL FIND",
     title: "A world with plenty to do",
@@ -74,20 +41,6 @@ const en: HomeText = {
 };
 
 const de: HomeText = {
-  card: {
-    caption: "Jeder Gegenstand ist anders",
-    name: "Klinge des Aschenwächters",
-    rarity: "Legendär",
-    type: "Einhandschwert",
-    stats: [
-      { label: "Schaden", value: "142–168", pct: 87 },
-      { label: "Krit-Chance", value: "+6%", pct: 92 },
-      { label: "Angriffstempo", value: "+11%", pct: 64 },
-    ],
-    req: "Benötigt: Krieger, Stufe 35",
-    quality: "Identifikationsqualität",
-    foot: "Ein seltener Boss-Drop. Dein Exemplar kann bessere oder schlechtere Werte haben.",
-  },
   features: {
     kicker: "WAS DICH ERWARTET",
     title: "Eine Welt mit viel zu tun",
@@ -104,20 +57,6 @@ const de: HomeText = {
 };
 
 const cs: HomeText = {
-  card: {
-    caption: "Každý předmět je jiný",
-    name: "Čepel popelového strážce",
-    rarity: "Legendární",
-    type: "Jednoruční meč",
-    stats: [
-      { label: "Poškození", value: "142–168", pct: 87 },
-      { label: "Šance na krit", value: "+6%", pct: 92 },
-      { label: "Rychlost útoku", value: "+11%", pct: 64 },
-    ],
-    req: "Vyžaduje: Válečník, úr. 35",
-    quality: "Kvalita identifikace",
-    foot: "Vzácná kořist z bosse. Tvůj kus může mít lepší i horší hodnoty.",
-  },
   features: {
     kicker: "CO NA SERVERU NAJDEŠ",
     title: "Svět, ve kterém je co dělat",
@@ -134,20 +73,6 @@ const cs: HomeText = {
 };
 
 const uk: HomeText = {
-  card: {
-    caption: "Кожен предмет унікальний",
-    name: "Клинок Попелястого Вартового",
-    rarity: "Легендарний",
-    type: "Одноручний меч",
-    stats: [
-      { label: "Шкода", value: "142–168", pct: 87 },
-      { label: "Шанс криту", value: "+6%", pct: 92 },
-      { label: "Швидкість атаки", value: "+11%", pct: 64 },
-    ],
-    req: "Потрібно: Воїн, рів. 35",
-    quality: "Якість ідентифікації",
-    foot: "Рідкісна здобич з боса. Твій екземпляр може мати кращі чи гірші показники.",
-  },
   features: {
     kicker: "ЩО ТИ ЗНАЙДЕШ",
     title: "Світ, у якому є чим зайнятися",
