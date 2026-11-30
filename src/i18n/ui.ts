@@ -16,6 +16,7 @@ const pl = {
   ranking: {
     kicker: "RANKING", title: "Najlepsi gracze", intro: "Ranking aktualizuje się co kilka minut, na podstawie danych z serwera.", sortLevel: "Wg poziomu", sortPlaytime: "Wg czasu gry",
     player: "Gracz", level: "Poziom", cls: "Klasa", guild: "Gildia", playtime: "Czas gry", empty: "Brak graczy w rankingu.", seoDesc: "Ranking graczy Mythoris wg poziomu i czasu gry.",
+    seasonTitle: "Sezon gildii #{n}", seasonEnds: "Koniec sezonu", seasonPoints: "Punkty", seasonEmpty: "Sezon gildii jeszcze nie ruszył - nikt nie zdobył punktów.",
   },
   wiki: {
     kicker: "WIKI", title: "Wiki Mythoris", intro: "Poradniki i informacje o świecie Mythoris: klasy, przedmioty, mechaniki.", searchPlaceholder: "Szukaj w wiki…", all: "Wszystkie", empty: "Brak stron wiki.",
@@ -114,6 +115,7 @@ const en: Ui = {
   ranking: {
     kicker: "LEADERBOARD", title: "Top players", intro: "The leaderboard refreshes every few minutes from server data.", sortLevel: "By level", sortPlaytime: "By playtime",
     player: "Player", level: "Level", cls: "Class", guild: "Guild", playtime: "Playtime", empty: "No players in the leaderboard yet.", seoDesc: "Mythoris player leaderboard by level and playtime.",
+    seasonTitle: "Guild season #{n}", seasonEnds: "Season ends", seasonPoints: "Points", seasonEmpty: "The guild season has not started yet - nobody has scored.",
   },
   wiki: {
     kicker: "WIKI", title: "Mythoris Wiki", intro: "Guides and info about the world of Mythoris: classes, items, mechanics.", searchPlaceholder: "Search the wiki…", all: "All", empty: "No wiki pages yet.",
@@ -210,6 +212,7 @@ const de: Ui = {
   ranking: {
     kicker: "RANGLISTE", title: "Beste Spieler", intro: "Die Rangliste wird alle paar Minuten mit Serverdaten aktualisiert.", sortLevel: "Nach Level", sortPlaytime: "Nach Spielzeit",
     player: "Spieler", level: "Level", cls: "Klasse", guild: "Gilde", playtime: "Spielzeit", empty: "Noch keine Spieler in der Rangliste.", seoDesc: "Mythoris-Spielerrangliste nach Level und Spielzeit.",
+    seasonTitle: "Gildensaison #{n}", seasonEnds: "Saisonende", seasonPoints: "Punkte", seasonEmpty: "Die Gildensaison hat noch nicht begonnen - niemand hat Punkte.",
   },
   wiki: {
     kicker: "WIKI", title: "Mythoris-Wiki", intro: "Anleitungen und Infos zur Welt von Mythoris: Klassen, Items, Mechaniken.", searchPlaceholder: "Im Wiki suchen…", all: "Alle", empty: "Noch keine Wiki-Seiten.",
@@ -306,6 +309,7 @@ const cs: Ui = {
   ranking: {
     kicker: "ŽEBŘÍČEK", title: "Nejlepší hráči", intro: "Žebříček se každých pár minut aktualizuje z dat serveru.", sortLevel: "Podle úrovně", sortPlaytime: "Podle času hraní",
     player: "Hráč", level: "Úroveň", cls: "Třída", guild: "Gilda", playtime: "Čas hraní", empty: "V žebříčku zatím nejsou žádní hráči.", seoDesc: "Žebříček hráčů Mythoris podle úrovně a času hraní.",
+    seasonTitle: "Sezóna gildy #{n}", seasonEnds: "Konec sezóny", seasonPoints: "Body", seasonEmpty: "Sezóna gild ještě nezačala - nikdo nemá body.",
   },
   wiki: {
     kicker: "WIKI", title: "Wiki Mythoris", intro: "Návody a informace o světě Mythoris: třídy, předměty, mechaniky.", searchPlaceholder: "Hledat ve wiki…", all: "Vše", empty: "Zatím žádné stránky wiki.",
@@ -402,6 +406,7 @@ const uk: Ui = {
   ranking: {
     kicker: "РЕЙТИНГ", title: "Найкращі гравці", intro: "Рейтинг оновлюється кожні кілька хвилин за даними сервера.", sortLevel: "За рівнем", sortPlaytime: "За часом гри",
     player: "Гравець", level: "Рівень", cls: "Клас", guild: "Гільдія", playtime: "Час гри", empty: "У рейтингу ще немає гравців.", seoDesc: "Рейтинг гравців Mythoris за рівнем і часом гри.",
+    seasonTitle: "Сезон гільдій #{n}", seasonEnds: "Кінець сезону", seasonPoints: "Бали", seasonEmpty: "Сезон гільдій ще не почався - ніхто не здобув балів.",
   },
   wiki: {
     kicker: "ВІКІ", title: "Вікі Mythoris", intro: "Посібники та інформація про світ Mythoris: класи, предмети, механіки.", searchPlaceholder: "Пошук у вікі…", all: "Усі", empty: "Сторінок вікі ще немає.",
