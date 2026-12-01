@@ -64,6 +64,9 @@ const pl = {
     hoursLeft: "{n} h",
     daysLeft: "{n} d",
   },
+  dungeons: {
+    title: "Dungeony i rajdy", intro: "Najlepsze czasy drużyn w dungeonach i rajdach. Ranking odświeża się co kilka minut.", player: "Gracz", time: "Czas", clears: "Przejścia", dungeon: "Dungeon", raid: "Rajd", empty: "Brak ukończonych dungeonów.", seoTitle: "Najlepsze czasy w dungeonach", seoDesc: "Dungeony - najlepsze czasy", link: "Dungeony i rajdy",
+  },
   stats: {
     achievements: "Osiągnięcia",
     unlocked: "Ukończone: {n} z {t}",
@@ -168,6 +171,9 @@ const en: Ui = {
     hoursLeft: "{n} h",
     daysLeft: "{n} d",
   },
+  dungeons: {
+    title: "Dungeons and raids", intro: "Best party times in dungeons and raids. The ranking refreshes every few minutes.", player: "Player", time: "Time", clears: "Clears", dungeon: "Dungeon", raid: "Raid", empty: "No dungeons completed yet.", seoTitle: "Best dungeon times", seoDesc: "Dungeons - best times", link: "Dungeons and raids",
+  },
   stats: {
     achievements: "Achievements",
     unlocked: "Completed: {n} of {t}",
@@ -269,6 +275,9 @@ const de: Ui = {
     inLessThanHour: "< 1 Std.",
     hoursLeft: "{n} Std.",
     daysLeft: "{n} T",
+  },
+  dungeons: {
+    title: "Dungeons und Raids", intro: "Beste Gruppenzeiten in Dungeons und Raids. Die Rangliste wird alle paar Minuten aktualisiert.", player: "Spieler", time: "Zeit", clears: "Abschlüsse", dungeon: "Dungeon", raid: "Raid", empty: "Noch keine Dungeons abgeschlossen.", seoTitle: "Beste Dungeon-Zeiten", seoDesc: "Dungeons - Bestzeiten", link: "Dungeons und Raids",
   },
   stats: {
     achievements: "Erfolge",
@@ -372,6 +381,9 @@ const cs: Ui = {
     hoursLeft: "{n} h",
     daysLeft: "{n} d",
   },
+  dungeons: {
+    title: "Dungeony a nájezdy", intro: "Nejlepší časy družin v dungeonech a nájezdech. Žebříček se obnovuje každých pár minut.", player: "Hráč", time: "Čas", clears: "Dokončení", dungeon: "Dungeon", raid: "Nájezd", empty: "Zatím nikdo nedokončil dungeon.", seoTitle: "Nejlepší časy v dungeonech", seoDesc: "Dungeony - nejlepší časy", link: "Dungeony a nájezdy",
+  },
   stats: {
     achievements: "Úspěchy",
     unlocked: "Splněno: {n} z {t}",
@@ -473,6 +485,9 @@ const uk: Ui = {
     inLessThanHour: "< 1 год",
     hoursLeft: "{n} год",
     daysLeft: "{n} д",
+  },
+  dungeons: {
+    title: "Підземелля та рейди", intro: "Найкращі часи загонів у підземеллях і рейдах. Рейтинг оновлюється кожні кілька хвилин.", player: "Гравець", time: "Час", clears: "Проходження", dungeon: "Підземелля", raid: "Рейд", empty: "Ще ніхто не пройшов підземелля.", seoTitle: "Найкращі часи в підземеллях", seoDesc: "Підземелля - найкращі часи", link: "Підземелля та рейди",
   },
   stats: {
     achievements: "Досягнення",
