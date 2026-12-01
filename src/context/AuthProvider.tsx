@@ -14,6 +14,9 @@ export interface MinecraftProfile {
   // pola z pluginu (osiagniecia, tytuly, pety) - moga nie istniec u starszych wpisow
   titles?: { active: string | null; name: Record<string, string> };
   achievements?: { unlocked: number; total: number; recent: { id: string; name: Record<string, string>; date: string }[] };
+  discoveries?: { found: number; total: number };
+  professions?: { id: string; name: Record<string, string>; level: number }[];
+  mounts?: string[];
   pets?: { id: string; name: Record<string, string>; rarity: string | null; level: number; active: boolean }[];
 }
 
