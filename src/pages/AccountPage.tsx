@@ -2,6 +2,7 @@ import { useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
 import ApiState from "../components/ApiState";
 import Page from "../components/Page";
+import WikiAdmin from "../components/WikiAdmin";
 import { useAuth } from "../context/AuthProvider";
 import { useSite } from "../context/SiteProvider";
 import { api, API_BASE, ApiError, loginUrl } from "../lib/api";
@@ -127,6 +128,7 @@ export default function AccountPage() {
             </section>
           )}
           {isAdmin && <AccessManager />}
+          {isAdmin && <WikiAdmin />}
           <p style={{ marginTop: 32 }}>
             <button type="button" className="btn btn-ghost" onClick={logout}>{ui.nav.logout}</button>
           </p>

@@ -8,6 +8,9 @@ const pl = {
     save: "Zapisz", saving: "Zapisywanie…", saved: "Zapisano.", cancel: "Anuluj", delete: "Usuń", edit: "Edytuj", add: "Dodaj", back: "Wróć",
     confirmDelete: "Na pewno usunąć? Tej operacji nie można cofnąć.", skip: "Przejdź do treści", language: "Język", menu: "Menu", closed: "zamknij",
   },
+  wikiAdmin: {
+    title: "Wiki z danych gry", intro: "Strony generowane automatycznie z plików serwera (auto-*). Odświeżenie zleca pluginowi ponowną publikację - zwykle w ciągu minuty.", refresh: "Odśwież wiki", requested: "Zlecono odświeżenie.", pending: "Plugin jeszcze nie podjął zlecenia.", handled: "Ostatnie zlecenie podjęte: {d}", empty: "Brak stron wygenerowanych z gry.", page: "Strona", updated: "Zaktualizowano",
+  },
   nav: { ranking: "Ranking", wiki: "Wiki", changelog: "Zmiany", login: "Zaloguj się", logout: "Wyloguj", account: "Konto", searchPlaceholder: "Nick gracza", searchLabel: "Szukaj profilu gracza", searchBtn: "Szukaj" },
   profile: {
     kicker: "PROFIL GRACZA", missing: "Nie znaleziono gracza (musi choć raz wejść na serwer).", level: "Poziom", cls: "Klasa", rank: "Ranga", guild: "Gildia",
@@ -106,6 +109,9 @@ const en: Ui = {
     save: "Save", saving: "Saving…", saved: "Saved.", cancel: "Cancel", delete: "Delete", edit: "Edit", add: "Add", back: "Back",
     confirmDelete: "Delete for good? This cannot be undone.", skip: "Skip to content", language: "Language", menu: "Menu", closed: "close",
   },
+  wikiAdmin: {
+    title: "Wiki from game data", intro: "Pages generated automatically from the server files (auto-*). Refreshing asks the plugin to publish again - usually within a minute.", refresh: "Refresh wiki", requested: "Refresh requested.", pending: "The plugin has not picked the request up yet.", handled: "Last request handled: {d}", empty: "No pages generated from the game yet.", page: "Page", updated: "Updated",
+  },
   nav: { ranking: "Ranking", wiki: "Wiki", changelog: "Changelog", login: "Log in", logout: "Log out", account: "Account", searchPlaceholder: "Player name", searchLabel: "Search for a player profile", searchBtn: "Search" },
   profile: {
     kicker: "PLAYER PROFILE", missing: "Player not found (they must have joined the server at least once).", level: "Level", cls: "Class", rank: "Rank", guild: "Guild",
@@ -201,6 +207,9 @@ const de: Ui = {
     rateLimited: "Zu viele Anfragen. Warte einen Moment und versuche es erneut.", forbidden: "Dazu hast du keine Berechtigung.", notFound: "Nicht gefunden.",
     save: "Speichern", saving: "Wird gespeichert…", saved: "Gespeichert.", cancel: "Abbrechen", delete: "Löschen", edit: "Bearbeiten", add: "Hinzufügen", back: "Zurück",
     confirmDelete: "Wirklich löschen? Das lässt sich nicht rückgängig machen.", skip: "Zum Inhalt springen", language: "Sprache", menu: "Menü", closed: "schließen",
+  },
+  wikiAdmin: {
+    title: "Wiki aus Spieldaten", intro: "Automatisch aus den Serverdateien erzeugte Seiten (auto-*). Das Aktualisieren weist das Plugin an, erneut zu veröffentlichen - meist innerhalb einer Minute.", refresh: "Wiki aktualisieren", requested: "Aktualisierung angefordert.", pending: "Das Plugin hat die Anfrage noch nicht übernommen.", handled: "Letzte Anfrage bearbeitet: {d}", empty: "Noch keine Seiten aus dem Spiel erzeugt.", page: "Seite", updated: "Aktualisiert",
   },
   nav: { ranking: "Rangliste", wiki: "Wiki", changelog: "Änderungen", login: "Anmelden", logout: "Abmelden", account: "Konto", searchPlaceholder: "Spielername", searchLabel: "Spielerprofil suchen", searchBtn: "Suchen" },
   profile: {
@@ -298,6 +307,9 @@ const cs: Ui = {
     save: "Uložit", saving: "Ukládání…", saved: "Uloženo.", cancel: "Zrušit", delete: "Smazat", edit: "Upravit", add: "Přidat", back: "Zpět",
     confirmDelete: "Opravdu smazat? Tuto akci nelze vrátit.", skip: "Přejít na obsah", language: "Jazyk", menu: "Menu", closed: "zavřít",
   },
+  wikiAdmin: {
+    title: "Wiki z herních dat", intro: "Stránky automaticky generované ze souborů serveru (auto-*). Obnovení požádá plugin o novou publikaci - obvykle do minuty.", refresh: "Obnovit wiki", requested: "Obnovení vyžádáno.", pending: "Plugin zatím požadavek nepřevzal.", handled: "Poslední požadavek zpracován: {d}", empty: "Zatím žádné stránky generované ze hry.", page: "Stránka", updated: "Aktualizováno",
+  },
   nav: { ranking: "Žebříček", wiki: "Wiki", changelog: "Změny", login: "Přihlásit se", logout: "Odhlásit se", account: "Účet", searchPlaceholder: "Nick hráče", searchLabel: "Hledat profil hráče", searchBtn: "Hledat" },
   profile: {
     kicker: "PROFIL HRÁČE", missing: "Hráč nenalezen (musí alespoň jednou vstoupit na server).", level: "Úroveň", cls: "Třída", rank: "Hodnost", guild: "Gilda",
@@ -393,6 +405,9 @@ const uk: Ui = {
     rateLimited: "Забагато запитів. Зачекай трохи й спробуй ще раз.", forbidden: "У тебе немає дозволу на цю дію.", notFound: "Не знайдено.",
     save: "Зберегти", saving: "Збереження…", saved: "Збережено.", cancel: "Скасувати", delete: "Видалити", edit: "Редагувати", add: "Додати", back: "Назад",
     confirmDelete: "Точно видалити? Цю дію не можна скасувати.", skip: "Перейти до вмісту", language: "Мова", menu: "Меню", closed: "закрити",
+  },
+  wikiAdmin: {
+    title: "Вікі з ігрових даних", intro: "Сторінки, автоматично створені з файлів сервера (auto-*). Оновлення просить плагін опублікувати знову - зазвичай за хвилину.", refresh: "Оновити вікі", requested: "Оновлення запрошено.", pending: "Плагін ще не прийняв запит.", handled: "Останній запит оброблено: {d}", empty: "Ще немає сторінок, створених з гри.", page: "Сторінка", updated: "Оновлено",
   },
   nav: { ranking: "Рейтинг", wiki: "Вікі", changelog: "Зміни", login: "Увійти", logout: "Вийти", account: "Акаунт", searchPlaceholder: "Нік гравця", searchLabel: "Пошук профілю гравця", searchBtn: "Шукати" },
   profile: {
