@@ -74,6 +74,7 @@ export default function RankingPage() {
       ) : (
         <ApiState state={state} onRetry={reload} />
       )}
+      <p style={{ marginTop: "2rem" }}><Link to="/dungeony">{ui.dungeons.link}</Link></p>
     </Page>
   );
 }
