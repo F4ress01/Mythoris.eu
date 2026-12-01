@@ -17,6 +17,47 @@ interface Row {
   playtimeMinutes: number;
 }
 
+interface Season {
+  season: number;
+  endsAt: number;
+  ranking: { position: number; name: string; tag: string; points: number }[];
+}
+
+/** Ranking gildii w bieżącym sezonie (GET /api/guild-season); bez sezonu lub danych sekcja się nie pokazuje. */
+function GuildSeason() {
+  const { ui, locale } = useSite();
+  const r = ui.ranking;
+  const { data, state } = useApi<Season>(API_BASE ? "/api/guild-season" : null);
+  if (state !== "ok" || !data || data.ranking.length === 0) return null;
+  const ends = data.endsAt ? new Date(data.endsAt).toLocaleDateString(locale) : null;
+  return (
+    <section aria-labelledby="gseason-h" style={{ marginBottom: "2rem" }}>
+      <h3 id="gseason-h">{r.seasonTitle.replace("{n}", String(data.season))}</h3>
+      {ends && <p className="lede">{r.seasonEnds}: {ends}</p>}
+      <div className="table-wrap">
+        <table className="rank-table">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">{r.guild}</th>
+              <th scope="col">{r.seasonPoints}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {data.ranking.slice(0, 10).map((g) => (
+              <tr key={g.position}>
+                <td>{g.position}</td>
+                <td>{g.tag ? `[${g.tag}] ` : ""}{g.name}</td>
+                <td>{g.points}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
+
 export default function RankingPage() {
   const { ui } = useSite();
   const r = ui.ranking;
@@ -28,6 +69,7 @@ export default function RankingPage() {
       <p className="kicker">{r.kicker}</p>
       <h2>{r.title}</h2>
       <p className="lede">{r.intro}</p>
+      <GuildSeason />
       <div className="toolbar">
         <div className="seg" role="group" aria-label={r.kicker}>
           <button type="button" aria-pressed={sort === "level"} className={sort === "level" ? "active" : ""} onClick={() => setSort("level")}>{r.sortLevel}</button>

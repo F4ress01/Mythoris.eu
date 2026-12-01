@@ -61,6 +61,28 @@ export default function ProfilePage() {
               )}
             </section>
           )}
+          {(data.discoveries || (data.professions && data.professions.length > 0) || (data.mounts && data.mounts.length > 0)) && (
+            <section aria-labelledby="profile-progress" style={{ marginTop: 32 }}>
+              <h3 id="profile-progress">{s.discoveries}</h3>
+              {data.discoveries && <p>{s.discoveriesFound.replace("{f}", String(data.discoveries.found)).replace("{t}", String(data.discoveries.total))}</p>}
+              {data.professions && data.professions.length > 0 && (
+                <>
+                  <h4>{s.professions}</h4>
+                  <ul className="profile-chars">
+                    {data.professions.map((pf) => (
+                      <li key={pf.id}><strong>{pick(pf.name, locale).text || pf.id}</strong> — {s.profLevel.replace("{n}", String(pf.level))}</li>
+                    ))}
+                  </ul>
+                </>
+              )}
+              {data.mounts && data.mounts.length > 0 && (
+                <>
+                  <h4>{s.mounts}</h4>
+                  <p>{data.mounts.join(", ")}</p>
+                </>
+              )}
+            </section>
+          )}
           {data.pets && data.pets.length > 0 && (
             <section aria-labelledby="profile-pets" style={{ marginTop: 32 }}>
               <h3 id="profile-pets">{s.pets}</h3>
