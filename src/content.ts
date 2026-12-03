@@ -355,5 +355,5 @@ const base: Record<BaseLocale, SiteContent> = {
   },
 };
 
-// de / cs / uk: tlumaczenia w i18n/extra.ts (regulamin zostaje po angielsku, dopoki nie zostanie przetlumaczony)
+// de / cs / uk: tlumaczenia w i18n/extra.ts 
 export const content: Record<Locale, SiteContent> = { ...base, ...extraContent(base.en) };
