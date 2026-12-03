@@ -84,6 +84,12 @@ export interface SiteContent {
 
 export const SERVER_IP = "mythoris.eu";
 export const DISCORD_URL = "https://discord.gg/8875JXWfRE";
+export const SOCIALS = [
+  { id: "youtube", label: "YouTube", url: "https://www.youtube.com/@MythorisMMORPG" },
+  { id: "tiktok", label: "TikTok", url: "https://www.tiktok.com/@mythorismmorpg" },
+  { id: "x", label: "X", url: "https://x.com/MythorisMMORPG" },
+  { id: "instagram", label: "Instagram", url: "https://www.instagram.com/mythoris.eu/" },
+] as const;
 export const MC_VERSION = "1.21.11+";
 
 const base: Record<BaseLocale, SiteContent> = {

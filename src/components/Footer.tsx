@@ -1,5 +1,5 @@
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { MC_VERSION } from "../content";
+import { MC_VERSION, SOCIALS } from "../content";
 import { useSite } from "../context/SiteProvider";
 import { goToSection } from "../utils/sectionLink";
 
@@ -38,6 +38,15 @@ export default function Footer() {
             </li>
           </ul>
         </div>
+        <ul className="footer-links footer-socials" aria-label="Social media">
+          {SOCIALS.map((s) => (
+            <li key={s.id}>
+              <a href={s.url} target="_blank" rel="noopener noreferrer me">
+                {s.label}
+              </a>
+            </li>
+          ))}
+        </ul>
         <div className="copyright">{t.footer.copyright}</div>
       </div>
     </footer>

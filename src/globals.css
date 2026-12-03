@@ -239,6 +239,7 @@
   .footer-links{ display:flex; gap:24px; list-style:none; padding:0; margin:0; font-size:0.78rem; font-family:var(--font-pixel); }
   .footer-links a{ text-decoration:none; color:var(--muted); }
   .footer-links a:hover{ color:var(--accent); }
+  .footer-socials{ flex-wrap:wrap; margin-top:20px; }
   .copyright{ color:var(--muted-2); font-size:0.72rem; margin-top:36px; font-family:var(--font-pixel); }
 
   .copied-toast{
