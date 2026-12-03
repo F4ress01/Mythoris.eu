@@ -1,6 +1,6 @@
 import type { SiteContent } from "../content";
 
-// Tlumaczenia strony glownej, sklepu, paczek i stopki. Regulamin (rules.sections) zostaje po angielsku - tlumaczymy tylko naglowki.
+// Tlumaczenia strony glownej, sklepu, paczek i stopki.
 export function extraContent(en: SiteContent): Record<"de" | "cs" | "uk", SiteContent> {
   const de: SiteContent = {
     ...en,
@@ -40,7 +40,67 @@ export function extraContent(en: SiteContent): Record<"de" | "cs" | "uk", SiteCo
       miniOnline: "SERVER ONLINE",
       miniOnlineYes: "ONLINE",
     },
-    rules: { ...en.rules, kicker: "REGELN", title: "Mythoris.eu REGELN", intro: "Letzte Änderung: 27.10.2026 (Regeln auf Englisch)" },
+    rules: {
+      kicker: "REGELN",
+      title: "Mythoris.eu REGELN",
+      intro: "Letzte Änderung: 27.10.2026",
+      sections: [
+        {
+          heading: "§1. Allgemeine Bestimmungen",
+          items: [
+            "Mit dem Betreten des Servers akzeptierst du die folgenden Regeln und verpflichtest dich, sie einzuhalten.",
+            "Unkenntnis der Regeln oder fehlendes Wissen über ihre Existenz befreit nicht von der Verantwortung für Verstöße.",
+            "Die Administration ist berechtigt, auch in Situationen zu bestrafen, die nicht von den Regeln abgedeckt sind, wenn das Verhalten dem Server, seinem Ruf oder der Community schadet.",
+            "Die Regeln können ohne vorherige Ankündigung geändert werden.",
+            "Die Regeln sind Eigentum des Servers, ihr Kopieren ist verboten.",
+          ],
+        },
+        {
+          heading: "§2. Discord",
+          items: [
+            "Kein Spamming/Flooding.",
+            "Keine Nachahmung anderer Spieler oder der Administration.",
+            "Keine Weitergabe persönlicher Daten anderer Personen.",
+            "Keine übermäßigen Beleidigungen, Belästigungen oder unangemessene Sprache, auch nicht durch Emojis oder Wörter mit vulgärer Bedeutung.",
+            "Benutzername und Profilbild müssen angemessen sein.",
+            "Keine rassistischen/vulgären/erotischen/religiösen/politischen Themen.",
+            "Kein Senden von Dateien und Links mit rassistischen/vulgären/erotischen/religiösen/pornografischen Inhalten.",
+            "Kein Handel im echten Leben (IRL).",
+            "Keine Werbung.",
+            "Kein Pingen der Administration.",
+            "Keine Zitate von Nachrichten, die gegen die Regeln verstoßen.",
+            "Kein Streamen unethischer Inhalte oder Material, das persönliche Daten anderer preisgibt.",
+          ],
+        },
+        {
+          heading: "§3. Minecraft",
+          items: [
+            "Kein Cheaten/Verwenden von Mods oder Skripten, die dir das Spiel erleichtern und dir Vorteile gegenüber anderen Spielern verschaffen (auch nicht deren Besitz) sowie keine Zusammenarbeit mit Personen, die sie nutzen. Wenn du unsicher bist, ob ein Mod/Skript erlaubt ist, frage andere Spieler oder erstelle ein Support-Ticket.",
+            "Keine Zweitaccounts.",
+            "Keine Werbung.",
+            "Keine Nachahmung anderer Spieler oder der Administration.",
+            "Das Ausnutzen von Server-/Spielfehlern ist verboten. Alle solchen Fehler müssen der Administration gemeldet werden; das Nichtmelden gilt als Ausnutzen.",
+            "Keine unangemessenen Benutzernamen/Skins/Accessoires.",
+            "Es ist verboten, Nachrichten zu senden, die vulgär, beleidigend oder negativ im Ton sind oder andere Nutzer verletzen könnten.",
+            "Keine Links, die nichts mit Mythoris.eu zu tun haben.",
+            "Keine Weitergabe persönlicher Daten anderer Personen.",
+            "Kein übermäßiges Spamming/Flooding und keine Dauer-Großschreibung (Caps Lock).",
+            "Kein Senden von Nachrichten mittels Skripten/Tiny Task usw.",
+          ],
+        },
+        {
+          heading: "§4. Strafen",
+          lead: "Strafen werden von der Administration anhand des Ausmaßes des Schadens und der Zusammenarbeit mit der Administration festgelegt und aus folgenden Optionen gewählt:",
+          items: [
+            "Mute: 60s/5min/10min/1h/1d/7d;",
+            "Temporärer Bann: 3d/7d/14d/30d;",
+            "Permanenter Bann;",
+            "Andere Strafe, falls die obigen Strafen nicht angemessen sind.",
+          ],
+        },
+      ],
+      note: "© 2026 Mythoris.eu",
+    },
     packs: {
       kicker: "RESOURCEPACKS",
       title: "Mythoris-Resourcepacks",
@@ -103,7 +163,67 @@ export function extraContent(en: SiteContent): Record<"de" | "cs" | "uk", SiteCo
       miniOnline: "SERVER ONLINE",
       miniOnlineYes: "ONLINE",
     },
-    rules: { ...en.rules, kicker: "PRAVIDLA", title: "PRAVIDLA Mythoris.eu", intro: "Poslední změna: 27.10.2026 (pravidla v angličtině)" },
+    rules: {
+      kicker: "PRAVIDLA",
+      title: "PRAVIDLA Mythoris.eu",
+      intro: "Poslední změna: 27.10.2026",
+      sections: [
+        {
+          heading: "§1. Obecná ustanovení",
+          items: [
+            "Vstupem na server přijímáš níže uvedená pravidla a zavazuješ se je dodržovat.",
+            "Neznalost pravidel nebo nevědomost o jejich existenci nezbavuje odpovědnosti za jejich porušení.",
+            "Administrace má právo potrestat i v situacích, které pravidla neupravují, pokud jednání škodí serveru, jeho pověsti nebo komunitě.",
+            "Pravidla se mohou změnit bez předchozího upozornění.",
+            "Pravidla jsou majetkem serveru a jejich kopírování je zakázáno.",
+          ],
+        },
+        {
+          heading: "§2. Discord",
+          items: [
+            "Žádný spam/flood.",
+            "Žádné vydávání se za jiné hráče a administraci.",
+            "Žádné sdílení osobních údajů jiných osob.",
+            "Žádné nadměrné urážení, obtěžování či nevhodné vyjadřování, a to ani pomocí emoji a slov s vulgárním podtextem.",
+            "Uživatelské jméno a profilový obrázek musí být vhodné.",
+            "Žádná rasistická/vulgární/erotická/náboženská/politická témata.",
+            "Žádné posílání souborů a odkazů s rasistickým/vulgárním/erotickým/náboženským/pornografickým obsahem.",
+            "Žádné obchodování v reálném životě (IRL).",
+            "Žádná propagace.",
+            "Žádné pingování administrace.",
+            "Žádné citování zpráv, které porušují pravidla.",
+            "Žádné streamování neetického obsahu ani materiálu odhalujícího osobní údaje jiných osob.",
+          ],
+        },
+        {
+          heading: "§3. Minecraft",
+          items: [
+            "Žádné cheatování/používání modů či skriptů, které ti usnadňují hru a dávají ti výhodu před ostatními hráči (včetně jejich vlastnění), a žádná spolupráce s lidmi, kteří je používají. Pokud si nejsi jistý, zda je mod/skript povolen, zeptej se ostatních hráčů nebo vytvoř support ticket.",
+            "Žádné multiúčty.",
+            "Žádná propagace.",
+            "Žádné vydávání se za jiné hráče a administraci.",
+            "Je zakázáno zneužívat chyby serveru/hry. Všechny takové chyby je nutné nahlásit administraci; jejich nenahlášení se považuje za zneužití.",
+            "Žádná nevhodná jména/skiny/doplňky.",
+            "Je zakázáno posílat zprávy, které jsou vulgární, urážlivé, negativní v tónu nebo které mohou urazit ostatní uživatele.",
+            "Žádné odkazy, které nesouvisejí s Mythoris.eu.",
+            "Žádné sdílení osobních údajů jiných osob.",
+            "Žádný nadměrný spam/flood a používání caps locku.",
+            "Žádné posílání zpráv pomocí skriptů/Tiny Task apod.",
+          ],
+        },
+        {
+          heading: "§4. Tresty",
+          lead: "Tresty určuje administrace podle rozsahu způsobené škody a spolupráce s administrací, a to z následujících možností:",
+          items: [
+            "Mute: 60s/5min/10min/1h/1d/7d;",
+            "Dočasný ban: 3d/7d/14d/30d;",
+            "Trvalý ban;",
+            "Jiný trest, pokud výše uvedené tresty nejsou vhodné.",
+          ],
+        },
+      ],
+      note: "© 2026 Mythoris.eu",
+    },
     packs: {
       kicker: "RESOURCE PACKY",
       title: "Resource packy Mythoris",
@@ -166,7 +286,67 @@ export function extraContent(en: SiteContent): Record<"de" | "cs" | "uk", SiteCo
       miniOnline: "СЕРВЕР ОНЛАЙН",
       miniOnlineYes: "ОНЛАЙН",
     },
-    rules: { ...en.rules, kicker: "ПРАВИЛА", title: "ПРАВИЛА Mythoris.eu", intro: "Остання зміна: 27.10.2026 (правила англійською)" },
+    rules: {
+      kicker: "ПРАВИЛА",
+      title: "ПРАВИЛА Mythoris.eu",
+      intro: "Остання зміна: 27.10.2026",
+      sections: [
+        {
+          heading: "§1. Загальні положення",
+          items: [
+            "Заходячи на сервер, ви приймаєте наведені нижче правила та зобов’язуєтеся їх дотримуватися.",
+            "Незнання правил або необізнаність про їхнє існування не звільняє від відповідальності за їх порушення.",
+            "Адміністрація має право покарати і в ситуаціях, не передбачених правилами, якщо дії шкодять серверу, його репутації або спільноті.",
+            "Правила можуть бути змінені без попереднього повідомлення.",
+            "Правила є власністю сервера, їх копіювання заборонено.",
+          ],
+        },
+        {
+          heading: "§2. Discord",
+          items: [
+            "Заборонено спам/флуд.",
+            "Заборонено видавати себе за інших гравців та адміністрацію.",
+            "Заборонено розголошувати особисті дані інших людей.",
+            "Заборонено надмірні образи, цькування чи недоречну лексику, зокрема за допомогою емодзі та слів із вульгарним підтекстом.",
+            "Ім’я користувача та аватар мають бути прийнятними.",
+            "Заборонені расистські/вульгарні/еротичні/релігійні/політичні теми.",
+            "Заборонено надсилати файли та посилання з расистським/вульгарним/еротичним/релігійним/порнографічним змістом.",
+            "Заборонена торгівля в реальному житті (IRL).",
+            "Заборонена реклама.",
+            "Заборонено пінгувати адміністрацію.",
+            "Заборонено цитувати повідомлення, що порушують правила.",
+            "Заборонено транслювати неетичний контент чи матеріали, що розкривають особисті дані інших людей.",
+          ],
+        },
+        {
+          heading: "§3. Minecraft",
+          items: [
+            "Заборонено чітерство/використання модів чи скриптів, які полегшують гру та дають перевагу над іншими гравцями (зокрема їх зберігання), а також співпраця з людьми, які їх використовують. Якщо ви не впевнені, чи дозволений мод/скрипт, запитайте інших гравців або створіть тікет підтримки.",
+            "Заборонені мультиакаунти.",
+            "Заборонена реклама.",
+            "Заборонено видавати себе за інших гравців та адміністрацію.",
+            "Заборонено використовувати помилки сервера/гри. Про всі такі помилки слід повідомляти адміністрацію; неповідомлення вважається використанням.",
+            "Заборонені недоречні імена/скіни/аксесуари.",
+            "Заборонено надсилати повідомлення, що є вульгарними, образливими, негативними за тоном або можуть образити інших користувачів.",
+            "Заборонені посилання, не пов’язані з Mythoris.eu.",
+            "Заборонено розголошувати особисті дані інших людей.",
+            "Заборонені надмірний спам/флуд та використання caps lock.",
+            "Заборонено надсилати повідомлення за допомогою скриптів/Tiny Task тощо.",
+          ],
+        },
+        {
+          heading: "§4. Покарання",
+          lead: "Покарання визначає адміністрація залежно від обсягу завданої шкоди та співпраці з адміністрацією, з-поміж таких варіантів:",
+          items: [
+            "Мут: 60с/5хв/10хв/1г/1д/7д;",
+            "Тимчасовий бан: 3д/7д/14д/30д;",
+            "Постійний бан;",
+            "Інше покарання, якщо наведені вище покарання недоречні.",
+          ],
+        },
+      ],
+      note: "© 2026 Mythoris.eu",
+    },
     packs: {
       kicker: "РЕСУРСПАКИ",
       title: "Ресурспаки Mythoris",
