@@ -116,7 +116,7 @@ export default function RankingPage() {
       ) : (
         <ApiState state={state} onRetry={reload} />
       )}
-      <p style={{ marginTop: "2rem" }}><Link to="/dungeony">{ui.dungeons.link}</Link></p>
+      <p style={{ marginTop: "2rem" }}><Link to="/dungeony">{ui.dungeons.link}</Link> | <Link to="/ranking-tygodniowy">{ui.weekly.link}</Link></p>
     </Page>
   );
 }
