@@ -67,6 +67,9 @@ const pl = {
     hoursLeft: "{n} h",
     daysLeft: "{n} d",
   },
+  weekly: {
+    title: "Ranking tygodniowy", intro: "Najlepsi gracze tygodnia w każdej kategorii. Nagrody dla topki rozdawane są w poniedziałek o północy.", current: "Trwający tydzień", last: "Poprzedni tydzień", endsIn: "Koniec za", days: "d", hours: "h", player: "Gracz", score: "Wynik", empty: "Brak wyników w tym tygodniu.", seoTitle: "Ranking tygodniowy", seoDesc: "Ranking tygodniowy - najlepsi gracze tygodnia", link: "Ranking tygodniowy",
+  },
   dungeons: {
     title: "Dungeony i rajdy", intro: "Najlepsze czasy drużyn w dungeonach i rajdach. Ranking odświeża się co kilka minut.", player: "Gracz", time: "Czas", clears: "Przejścia", dungeon: "Dungeon", raid: "Rajd", empty: "Brak ukończonych dungeonów.", seoTitle: "Najlepsze czasy w dungeonach", seoDesc: "Dungeony - najlepsze czasy", link: "Dungeony i rajdy",
   },
@@ -177,6 +180,9 @@ const en: Ui = {
     hoursLeft: "{n} h",
     daysLeft: "{n} d",
   },
+  weekly: {
+    title: "Weekly ranking", intro: "The best players of the week in every category. Rewards for the top places are handed out on Monday at midnight.", current: "This week", last: "Last week", endsIn: "Ends in", days: "d", hours: "h", player: "Player", score: "Score", empty: "No results this week yet.", seoTitle: "Weekly ranking", seoDesc: "Weekly ranking - best players of the week", link: "Weekly ranking",
+  },
   dungeons: {
     title: "Dungeons and raids", intro: "Best party times in dungeons and raids. The ranking refreshes every few minutes.", player: "Player", time: "Time", clears: "Clears", dungeon: "Dungeon", raid: "Raid", empty: "No dungeons completed yet.", seoTitle: "Best dungeon times", seoDesc: "Dungeons - best times", link: "Dungeons and raids",
   },
@@ -284,6 +290,9 @@ const de: Ui = {
     inLessThanHour: "< 1 Std.",
     hoursLeft: "{n} Std.",
     daysLeft: "{n} T",
+  },
+  weekly: {
+    title: "Wochenrangliste", intro: "Die besten Spieler der Woche in jeder Kategorie. Belohnungen für die Top-Plätze gibt es montags um Mitternacht.", current: "Diese Woche", last: "Letzte Woche", endsIn: "Endet in", days: "T", hours: "Std", player: "Spieler", score: "Ergebnis", empty: "Noch keine Ergebnisse in dieser Woche.", seoTitle: "Wochenrangliste", seoDesc: "Wochenrangliste - beste Spieler der Woche", link: "Wochenrangliste",
   },
   dungeons: {
     title: "Dungeons und Raids", intro: "Beste Gruppenzeiten in Dungeons und Raids. Die Rangliste wird alle paar Minuten aktualisiert.", player: "Spieler", time: "Zeit", clears: "Abschlüsse", dungeon: "Dungeon", raid: "Raid", empty: "Noch keine Dungeons abgeschlossen.", seoTitle: "Beste Dungeon-Zeiten", seoDesc: "Dungeons - Bestzeiten", link: "Dungeons und Raids",
@@ -393,6 +402,9 @@ const cs: Ui = {
     hoursLeft: "{n} h",
     daysLeft: "{n} d",
   },
+  weekly: {
+    title: "Týdenní žebříček", intro: "Nejlepší hráči týdne v každé kategorii. Odměny pro přední místa se rozdávají v pondělí o půlnoci.", current: "Tento týden", last: "Minulý týden", endsIn: "Končí za", days: "d", hours: "h", player: "Hráč", score: "Výsledek", empty: "Tento týden zatím žádné výsledky.", seoTitle: "Týdenní žebříček", seoDesc: "Týdenní žebříček - nejlepší hráči týdne", link: "Týdenní žebříček",
+  },
   dungeons: {
     title: "Dungeony a nájezdy", intro: "Nejlepší časy družin v dungeonech a nájezdech. Žebříček se obnovuje každých pár minut.", player: "Hráč", time: "Čas", clears: "Dokončení", dungeon: "Dungeon", raid: "Nájezd", empty: "Zatím nikdo nedokončil dungeon.", seoTitle: "Nejlepší časy v dungeonech", seoDesc: "Dungeony - nejlepší časy", link: "Dungeony a nájezdy",
   },
@@ -500,6 +512,9 @@ const uk: Ui = {
     inLessThanHour: "< 1 год",
     hoursLeft: "{n} год",
     daysLeft: "{n} д",
+  },
+  weekly: {
+    title: "Тижневий рейтинг", intro: "Найкращі гравці тижня в кожній категорії. Нагороди для топу видаються в понеділок опівночі.", current: "Цей тиждень", last: "Минулий тиждень", endsIn: "Закінчується через", days: "д", hours: "год", player: "Гравець", score: "Результат", empty: "Цього тижня ще немає результатів.", seoTitle: "Тижневий рейтинг", seoDesc: "Тижневий рейтинг - найкращі гравці тижня", link: "Тижневий рейтинг",
   },
   dungeons: {
     title: "Підземелля та рейди", intro: "Найкращі часи загонів у підземеллях і рейдах. Рейтинг оновлюється кожні кілька хвилин.", player: "Гравець", time: "Час", clears: "Проходження", dungeon: "Підземелля", raid: "Рейд", empty: "Ще ніхто не пройшов підземелля.", seoTitle: "Найкращі часи в підземеллях", seoDesc: "Підземелля - найкращі часи", link: "Підземелля та рейди",
