@@ -8,6 +8,7 @@ export const LOCALES = [
   { code: "es", label: "ES", name: "Español" },
   { code: "ru", label: "RU", name: "Русский" },
   { code: "pt", label: "PT", name: "Português" },
+  { code: "fr", label: "FR", name: "Français" },
 ] as const;
 
 export type LocaleCode = (typeof LOCALES)[number]["code"];
