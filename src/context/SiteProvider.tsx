@@ -64,6 +64,7 @@ export function SiteProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.setAttribute("lang", locale);
+    document.documentElement.setAttribute("dir", locale === "ar" ? "rtl" : "ltr");
   }, [locale]);
 
   const setLocale = useCallback((next: Locale) => {
