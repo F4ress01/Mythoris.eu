@@ -1,4 +1,5 @@
 import type { LocaleCode } from "./locales";
+import { home as home_it } from "./langs/it";
 
 /** Teksty nowych elementow strony glownej: sekcja "Co znajdziesz na serwerze". */
 export interface HomeText {
@@ -88,4 +89,4 @@ const uk: HomeText = {
   },
 };
 
-export const HOME: Record<LocaleCode, HomeText> = { pl, en, de, cs, uk };
+export const HOME: Record<LocaleCode, HomeText> = { pl, en, de, cs, uk, it: home_it };
