@@ -11,6 +11,7 @@ export const LOCALES = [
   { code: "fr", label: "FR", name: "Français" },
   { code: "lt", label: "LT", name: "Lietuvių" },
   { code: "be", label: "BE", name: "Беларуская" },
+  { code: "zh", label: "ZH", name: "简体中文" },
 ] as const;
 
 export type LocaleCode = (typeof LOCALES)[number]["code"];
