@@ -1,4 +1,5 @@
 import type { LocaleCode } from "./locales";
+import { ui as ui_it } from "./langs/it";
 
 const pl = {
   common: {
@@ -557,4 +558,4 @@ const uk: Ui = {
   },
 };
 
-export const ui: Record<LocaleCode, Ui> = { pl, en, de, cs, uk };
+export const ui: Record<LocaleCode, Ui> = { pl, en, de, cs, uk, it: ui_it };

@@ -1,6 +1,7 @@
 import { extraContent } from "./i18n/extra";
+import { content as content_it } from "./i18n/langs/it";
 
-export type Locale = "pl" | "en" | "de" | "cs" | "uk";
+export type Locale = "pl" | "en" | "de" | "cs" | "uk" | "it";
 type BaseLocale = "pl" | "en";
 
 export interface SiteContent {
@@ -362,4 +363,4 @@ const base: Record<BaseLocale, SiteContent> = {
 };
 
 // de / cs / uk: tlumaczenia w i18n/extra.ts 
-export const content: Record<Locale, SiteContent> = { ...base, ...extraContent(base.en) };
+export const content: Record<Locale, SiteContent> = { ...base, ...extraContent(base.en), it: content_it };
