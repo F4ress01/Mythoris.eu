@@ -1,4 +1,5 @@
 import type { LocaleCode } from "./locales";
+import { home as home_ru } from "./langs/ru";
 import { home as home_es } from "./langs/es";
 import { home as home_it } from "./langs/it";
 
@@ -90,4 +91,4 @@ const uk: HomeText = {
   },
 };
 
-export const HOME: Record<LocaleCode, HomeText> = { pl, en, de, cs, uk, it: home_it, es: home_es };
+export const HOME: Record<LocaleCode, HomeText> = { pl, en, de, cs, uk, it: home_it, es: home_es, ru: home_ru };
