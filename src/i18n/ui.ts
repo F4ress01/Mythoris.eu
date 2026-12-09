@@ -1,4 +1,5 @@
 import type { LocaleCode } from "./locales";
+import { ui as ui_lt } from "./langs/lt";
 import { ui as ui_fr } from "./langs/fr";
 import { ui as ui_pt } from "./langs/pt";
 import { ui as ui_ru } from "./langs/ru";
@@ -562,4 +563,4 @@ const uk: Ui = {
   },
 };
 
-export const ui: Record<LocaleCode, Ui> = { pl, en, de, cs, uk, it: ui_it, es: ui_es, ru: ui_ru, pt: ui_pt, fr: ui_fr };
+export const ui: Record<LocaleCode, Ui> = { pl, en, de, cs, uk, it: ui_it, es: ui_es, ru: ui_ru, pt: ui_pt, fr: ui_fr, lt: ui_lt };
