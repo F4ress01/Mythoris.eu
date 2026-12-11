@@ -436,6 +436,14 @@
   .changelog ul{ margin:8px 0; padding-left:20px; }
 
   .account-block{ margin-top:28px; padding:18px; background:var(--panel); border:3px solid #000; box-shadow:3px 3px 0 0 #000; }
+  .server-stats{ display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:10px; margin:14px 0; }
+  .server-stats > div{ padding:10px 12px; background:var(--panel-2); border:3px solid #000; }
+  .server-stats dt{ font-family:var(--font-pixel); font-size:0.7rem; color:var(--ench); }
+  .server-stats dd{ margin:6px 0 0; font-size:1.05rem; overflow-wrap:anywhere; }
+  .server-logs{ list-style:none; padding:0; display:grid; gap:6px; font-size:0.9rem; }
+  .server-logs li{ overflow-wrap:anywhere; }
+  .server-logs li.severe{ color:#ff8a80; }
+  .server-logs time{ opacity:0.7; }
   .inline-form{ display:flex; flex-wrap:wrap; gap:10px; margin:12px 0; }
   .inline-form .field{ flex:1; min-width:160px; }
   .editor-list{ list-style:none; padding:0; display:grid; gap:8px; }
