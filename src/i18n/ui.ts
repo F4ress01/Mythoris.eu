@@ -1,4 +1,15 @@
 import type { LocaleCode } from "./locales";
+import { ui as ui_bn } from "./langs/bn";
+import { ui as ui_id } from "./langs/id";
+import { ui as ui_ar } from "./langs/ar";
+import { ui as ui_hi } from "./langs/hi";
+import { ui as ui_zh } from "./langs/zh";
+import { ui as ui_be } from "./langs/be";
+import { ui as ui_lt } from "./langs/lt";
+import { ui as ui_fr } from "./langs/fr";
+import { ui as ui_pt } from "./langs/pt";
+import { ui as ui_ru } from "./langs/ru";
+import { ui as ui_es } from "./langs/es";
 import { ui as ui_it } from "./langs/it";
 
 const pl = {
@@ -558,4 +569,4 @@ const uk: Ui = {
   },
 };
 
-export const ui: Record<LocaleCode, Ui> = { pl, en, de, cs, uk, it: ui_it };
+export const ui: Record<LocaleCode, Ui> = { pl, en, de, cs, uk, it: ui_it, es: ui_es, ru: ui_ru, pt: ui_pt, fr: ui_fr, lt: ui_lt, be: ui_be, zh: ui_zh, hi: ui_hi, ar: ui_ar, id: ui_id, bn: ui_bn };

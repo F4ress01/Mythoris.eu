@@ -1,7 +1,18 @@
 import { extraContent } from "./i18n/extra";
+import { content as content_bn } from "./i18n/langs/bn";
+import { content as content_id } from "./i18n/langs/id";
+import { content as content_ar } from "./i18n/langs/ar";
+import { content as content_hi } from "./i18n/langs/hi";
+import { content as content_zh } from "./i18n/langs/zh";
+import { content as content_be } from "./i18n/langs/be";
+import { content as content_lt } from "./i18n/langs/lt";
+import { content as content_fr } from "./i18n/langs/fr";
+import { content as content_pt } from "./i18n/langs/pt";
+import { content as content_ru } from "./i18n/langs/ru";
+import { content as content_es } from "./i18n/langs/es";
 import { content as content_it } from "./i18n/langs/it";
 
-export type Locale = "pl" | "en" | "de" | "cs" | "uk" | "it";
+export type Locale = "pl" | "en" | "de" | "cs" | "uk" | "it" | "es" | "ru" | "pt" | "fr" | "lt" | "be" | "zh" | "hi" | "ar" | "id" | "bn";
 type BaseLocale = "pl" | "en";
 
 export interface SiteContent {
@@ -363,4 +374,4 @@ const base: Record<BaseLocale, SiteContent> = {
 };
 
 // de / cs / uk: tlumaczenia w i18n/extra.ts 
-export const content: Record<Locale, SiteContent> = { ...base, ...extraContent(base.en), it: content_it };
+export const content: Record<Locale, SiteContent> = { ...base, ...extraContent(base.en), it: content_it, es: content_es, ru: content_ru, pt: content_pt, fr: content_fr, lt: content_lt, be: content_be, zh: content_zh, hi: content_hi, ar: content_ar, id: content_id, bn: content_bn };

@@ -1,4 +1,15 @@
 import type { LocaleCode } from "./locales";
+import { home as home_bn } from "./langs/bn";
+import { home as home_id } from "./langs/id";
+import { home as home_ar } from "./langs/ar";
+import { home as home_hi } from "./langs/hi";
+import { home as home_zh } from "./langs/zh";
+import { home as home_be } from "./langs/be";
+import { home as home_lt } from "./langs/lt";
+import { home as home_fr } from "./langs/fr";
+import { home as home_pt } from "./langs/pt";
+import { home as home_ru } from "./langs/ru";
+import { home as home_es } from "./langs/es";
 import { home as home_it } from "./langs/it";
 
 /** Teksty nowych elementow strony glownej: sekcja "Co znajdziesz na serwerze". */
@@ -89,4 +100,4 @@ const uk: HomeText = {
   },
 };
 
-export const HOME: Record<LocaleCode, HomeText> = { pl, en, de, cs, uk, it: home_it };
+export const HOME: Record<LocaleCode, HomeText> = { pl, en, de, cs, uk, it: home_it, es: home_es, ru: home_ru, pt: home_pt, fr: home_fr, lt: home_lt, be: home_be, zh: home_zh, hi: home_hi, ar: home_ar, id: home_id, bn: home_bn };
