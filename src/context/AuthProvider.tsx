@@ -17,6 +17,10 @@ export interface MinecraftProfile {
   discoveries?: { found: number; total: number };
   professions?: { id: string; name: Record<string, string>; level: number }[];
   mounts?: string[];
+  museum?: { done: number; total: number; collections: { id: string; name: Record<string, string>; done: number; total: number }[] };
+  fishing?: { caught: number; species: number; total: number; records: { id: string; name: Record<string, string>; rarity: string | null; cm: number }[] };
+  arena?: { rating: number; wins: number; losses: number; season: number };
+  novice?: { done: number; total: number };
   pets?: { id: string; name: Record<string, string>; rarity: string | null; level: number; active: boolean }[];
 }
 
