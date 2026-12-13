@@ -83,6 +83,42 @@ export default function ProfilePage() {
               )}
             </section>
           )}
+          {data.novice && data.novice.total > 0 && (
+            <p className="lede">{s.novice}: <strong>{s.noviceDone.replace("{d}", String(data.novice.done)).replace("{t}", String(data.novice.total))}</strong></p>
+          )}
+          {data.arena && (
+            <section aria-labelledby="profile-arena" style={{ marginTop: 32 }}>
+              <h3 id="profile-arena">{s.arena}</h3>
+              <p>{s.arenaSummary.replace("{r}", String(data.arena.rating)).replace("{w}", String(data.arena.wins)).replace("{l}", String(data.arena.losses))}</p>
+            </section>
+          )}
+          {data.fishing && (
+            <section aria-labelledby="profile-fishing" style={{ marginTop: 32 }}>
+              <h3 id="profile-fishing">{s.fishing}</h3>
+              <p>{s.fishingSummary.replace("{c}", String(data.fishing.caught)).replace("{s}", String(data.fishing.species)).replace("{t}", String(data.fishing.total))}</p>
+              {data.fishing.records.length > 0 && (
+                <>
+                  <h4>{s.fishingRecords}</h4>
+                  <ul className="profile-chars">
+                    {data.fishing.records.map((r) => (
+                      <li key={r.id}><strong>{pick(r.name, locale).text || r.id}</strong> — {r.cm} cm</li>
+                    ))}
+                  </ul>
+                </>
+              )}
+            </section>
+          )}
+          {data.museum && data.museum.total > 0 && (
+            <section aria-labelledby="profile-museum" style={{ marginTop: 32 }}>
+              <h3 id="profile-museum">{s.museum}</h3>
+              <p>{s.museumDone.replace("{d}", String(data.museum.done)).replace("{t}", String(data.museum.total))}</p>
+              <ul className="profile-chars">
+                {data.museum.collections.map((c) => (
+                  <li key={c.id}><strong>{pick(c.name, locale).text || c.id}</strong> — {c.done}/{c.total}</li>
+                ))}
+              </ul>
+            </section>
+          )}
           {data.pets && data.pets.length > 0 && (
             <section aria-labelledby="profile-pets" style={{ marginTop: 32 }}>
               <h3 id="profile-pets">{s.pets}</h3>
