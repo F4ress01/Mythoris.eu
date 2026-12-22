@@ -4,6 +4,7 @@ import ApiState from "../components/ApiState";
 import Page from "../components/Page";
 import ProfileSearch from "../components/ProfileSearch";
 import { useSite } from "../context/SiteProvider";
+import { pending } from "../i18n/pending";
 import { API_BASE } from "../lib/api";
 import { useApi } from "../lib/useApi";
 
@@ -59,7 +60,7 @@ function GuildSeason() {
 }
 
 export default function RankingPage() {
-  const { ui } = useSite();
+  const { ui, locale } = useSite();
   const r = ui.ranking;
   const [sort, setSort] = useState<"level" | "playtime">("level");
   const { data, state, reload } = useApi<{ players: Row[] }>(API_BASE ? `/api/leaderboard?sort=${sort}&limit=50` : null);
@@ -116,7 +117,7 @@ export default function RankingPage() {
       ) : (
         <ApiState state={state} onRetry={reload} />
       )}
-      <p style={{ marginTop: "2rem" }}><Link to="/dungeony">{ui.dungeons.link}</Link> | <Link to="/ranking-tygodniowy">{ui.weekly.link}</Link></p>
+      <p style={{ marginTop: "2rem" }}><Link to="/dungeony">{ui.dungeons.link}</Link> | <Link to="/ranking-tygodniowy">{ui.weekly.link}</Link> | <Link to="/topki">{pending(locale).topki.link}</Link></p>
     </Page>
   );
 }
