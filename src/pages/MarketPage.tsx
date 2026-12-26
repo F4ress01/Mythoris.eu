@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import ApiState from "../components/ApiState";
 import Page from "../components/Page";
 import { useSite } from "../context/SiteProvider";
+import { pending } from "../i18n/pending";
 import { API_BASE } from "../lib/api";
 import { pick, type LText } from "../lib/localized";
 import { useApi } from "../lib/useApi";
@@ -12,6 +13,9 @@ interface Listing {
   seller: string;
   item: { name: string; material: string; rarity: string | null; category: string | null; amount: number; lore: string[] };
   price: number;
+  auction?: boolean;
+  bid?: number;
+  bidder?: string | null;
   expires: string | null;
 }
 interface MarketResponse {
@@ -35,6 +39,8 @@ export default function MarketPage() {
   const [category, setCategory] = useState("");
   const [rarity, setRarity] = useState("");
   const [sort, setSort] = useState<Sort>("newest");
+  const [type, setType] = useState("");
+  const a = pending(locale).auctions;
   const [page, setPage] = useState(1);
 
   // wyszukiwanie z opoznieniem, zeby nie wysylac zapytania przy kazdym znaku
@@ -47,6 +53,7 @@ export default function MarketPage() {
   if (q) params.set("q", q);
   if (category) params.set("category", category);
   if (rarity) params.set("rarity", rarity);
+  if (type) params.set("type", type);
   params.set("sort", sort);
   if (page > 1) params.set("page", String(page));
   const { data, state, reload } = useApi<MarketResponse>(API_BASE ? `/api/market?${params}` : null);
@@ -87,6 +94,12 @@ export default function MarketPage() {
             <option key={r} value={r}>{m.rarities[r]}</option>
           ))}
         </select>
+        <label className="sr-only" htmlFor="market-type">{a.type}</label>
+        <select id="market-type" className="field" value={type} onChange={(e) => { setType(e.target.value); setPage(1); }}>
+          <option value="">{a.type}: {a.all}</option>
+          <option value="fixed">{a.type}: {a.fixed}</option>
+          <option value="auction">{a.type}: {a.auction}</option>
+        </select>
         <label className="sr-only" htmlFor="market-sort">{m.sortLabel}</label>
         <select id="market-sort" className="field" value={sort} onChange={(e) => { setSort(e.target.value as Sort); setPage(1); }}>
           {SORTS.map((s) => (
@@ -122,7 +135,14 @@ export default function MarketPage() {
                       </td>
                       <td><span className={`rarity rarity-${l.item.rarity ?? "none"}`}>{rarityLabel(l.item.rarity)}</span></td>
                       <td>{l.item.amount}</td>
-                      <td>{money.format(l.price)}</td>
+                      <td>
+                        {l.auction ? (
+                          <>
+                            <span className="rarity rarity-none">{a.auctionBadge}</span>{" "}
+                            {l.bid ? <>{money.format(l.bid)} <small>({a.leader}: {l.bidder ?? "?"})</small></> : <small>{a.noBids.replace("{price}", money.format(l.price))}</small>}
+                          </>
+                        ) : money.format(l.price)}
+                      </td>
                       <td>
                         <Link to={`/profil/${encodeURIComponent(l.seller)}`} className="rank-player">
                           <img src={`https://mc-heads.net/avatar/${encodeURIComponent(l.seller)}/24`} alt="" width={24} height={24} loading="lazy" />
